@@ -1,0 +1,67 @@
+/* Atender colors.
+   Lime + ink are the brand. Lime is ALWAYS an accent (CTA / highlight / logo
+   on dark) — never a surface. White is the default surface; ink is the loud
+   surface. Supporting + extended colors appear once per deliverable, as seasoning. */
+
+:root {
+  /* --- Primary --- */
+  --lime: #DEE57C;          /* the eye-catcher: CTAs, highlights, logo on ink */
+  --ink: #171921;          /* the words; the loud surface */
+
+  /* --- Supporting accents (one at a time, never a background) --- */
+  --coral: #E9623D;
+  --pink: #E997AF;
+  --peach: #F2986C;
+
+  /* --- Extended palette (charts, illustration, rare accents) --- */
+  --navy-dark: #1C2335;
+  --navy: #2D4477;
+  --mint: #A0C9CB;
+  --brick: #733635;
+  --teal-dark: #172B36;
+  --teal: #114C5A;
+  --gold: #FFC801;
+  --sage: #D9E8E3;
+
+  /* --- Neutrals --- */
+  --white: #FFFFFF;
+  --off-white: #FAFAF7;     /* default soft surface */
+
+  /* Ink tints — for muted text, rules, hovers on light surfaces */
+  --ink-700: #3A3C44;
+  --ink-500: #6B6D75;       /* muted text on white */
+  --ink-300: #A8A9AD;       /* muted text on ink */
+  --ink-100: #E4E5E8;       /* hairline rule on white */
+  --ink-line-dark: #2E303A; /* hairline rule on ink */
+
+  /* ===== Semantic aliases ===== */
+
+  /* Surfaces */
+  --surface-default: var(--white);
+  --surface-soft: var(--off-white);
+  --surface-loud: var(--ink);     /* covers, dividers, hero bands */
+  --surface-card: var(--white);
+
+  /* Text */
+  --text-strong: var(--ink);
+  --text-body: var(--ink);
+  --text-muted: var(--ink-500);
+  --text-on-loud: var(--off-white);
+  --text-muted-on-loud: var(--ink-300);
+  --text-emphasis-on-loud: var(--lime);
+
+  /* Lines & borders */
+  --border-hairline: var(--ink-100);
+  --border-hairline-on-loud: var(--ink-line-dark);
+
+  /* Actions */
+  --action-fill: var(--lime);
+  --action-text: var(--ink);
+  --accent: var(--coral);   /* default supporting accent */
+
+  /* Charts */
+  --chart-1: var(--lime);
+  --chart-2: var(--coral);
+  --chart-3: var(--navy);
+  --chart-4: var(--teal);
+}

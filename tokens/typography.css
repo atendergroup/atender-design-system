@@ -1,0 +1,56 @@
+/* Atender typography.
+   One typeface: Manrope (Poppins/Inter fallback). Headings Bold/ExtraBold with
+   tight tracking; body Regular/Medium with airy line-height. Don't invent sizes
+   between the scale steps — pick the closest. */
+
+:root {
+  --font-sans: 'Manrope', 'Poppins', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-sans);
+  --font-body: var(--font-sans);
+
+  /* Weights */
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-extrabold: 800;
+
+  /* Type scale (px) */
+  --text-h1: 64px;          /* Display / H1 — ExtraBold */
+  --text-h2: 48px;          /* H2 — Bold */
+  --text-sub1: 32px;        /* Subheader 1 — Semibold */
+  --text-sub2: 24px;        /* Subheader 2 — Medium */
+  --text-p1: 18px;          /* Body large — Regular */
+  --text-p2: 16px;          /* Body — Regular */
+  --text-caption: 13px;     /* Caption / eyebrow — Medium, often uppercase */
+
+  /* Line heights */
+  --leading-display: 1.1;
+  --leading-heading: 1.2;
+  --leading-body: 1.5;
+
+  /* Tracking */
+  --tracking-display: -0.02em;
+  --tracking-body: 0;
+  --tracking-eyebrow: 0.08em;   /* uppercase caption labels */
+
+  /* ===== Semantic role aliases ===== */
+  --role-display-size: var(--text-h1);
+  --role-display-weight: var(--weight-extrabold);
+  --role-display-leading: var(--leading-display);
+  --role-display-tracking: var(--tracking-display);
+
+  --role-h2-size: var(--text-h2);
+  --role-h2-weight: var(--weight-bold);
+
+  --role-sub-size: var(--text-sub1);
+  --role-sub-weight: var(--weight-semibold);
+
+  --role-body-size: var(--text-p1);
+  --role-body-weight: var(--weight-regular);
+  --role-body-leading: var(--leading-body);
+
+  --role-eyebrow-size: var(--text-caption);
+  --role-eyebrow-weight: var(--weight-semibold);
+}

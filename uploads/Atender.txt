@@ -1,0 +1,3 @@
+Main color: DEE57C
+Secondary color: 171921
+Supporting colors: E9623D, E997AF, F2986C

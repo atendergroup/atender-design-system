@@ -1,0 +1,27 @@
+<!-- @dsCard group="Slides" viewport="1280x720" name="Content slide" subtitle="White interior. Small wordmark top-right, coral eyebrow, 3-up value props." -->
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:var(--font-sans);}
+  .slide{width:1280px;height:720px;background:var(--white);color:var(--ink);
+    padding:72px 88px;display:flex;flex-direction:column;position:relative;}
+  .logo{position:absolute;top:64px;right:88px;height:24px;width:auto;}
+  .eye{font-size:18px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--coral);margin-bottom:22px;}
+  h2{font-size:52px;font-weight:700;line-height:1.1;letter-spacing:-0.02em;max-width:900px;}
+  .props{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:auto;}
+  .vp{border-top:2px solid var(--coral);padding-top:18px;}
+  .vp .n{font-size:15px;font-weight:700;letter-spacing:.08em;color:var(--coral);}
+  .vp h3{font-size:24px;font-weight:700;letter-spacing:-0.01em;margin-top:12px;}
+  .vp p{font-size:16px;line-height:1.5;color:var(--text-muted);margin-top:10px;}
+</style></head><body>
+<div class="slide">
+  <img class="logo" src="../assets/logos/wordmark-dark.svg" alt="Atender">
+  <div class="eye">02 / Who it's for</div>
+  <h2>Built for operators who<br>care about the reply.</h2>
+  <div class="props">
+    <div class="vp"><div class="n">01</div><h3>Support Leads</h3><p>Drowning in volume, not in strategy.</p></div>
+    <div class="vp"><div class="n">02</div><h3>Ops &amp; CX Teams</h3><p>Running on spreadsheets and Slack.</p></div>
+    <div class="vp"><div class="n">03</div><h3>Founders</h3><p>Still answering tickets at midnight.</p></div>
+  </div>
+</div>
+</body></html>

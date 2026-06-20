@@ -1,0 +1,24 @@
+<!-- @dsCard group="Brand" viewport="700x200" name="Surfaces & the one-accent rule" subtitle="White is default, ink is loud, lime is the single eye-catcher." -->
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>
+  body{margin:0;font-family:var(--font-sans);padding:20px;background:var(--white);}
+  .row{display:flex;gap:16px;}
+  .cell{flex:1;height:150px;border-radius:var(--radius-l);padding:20px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;}
+  .eye{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;}
+  .h{font-size:21px;font-weight:800;line-height:1.1;letter-spacing:-0.02em;}
+  .pill{align-self:flex-start;background:var(--lime);color:var(--ink);font-size:11px;font-weight:700;padding:7px 14px;border-radius:999px;}
+  .b{border:1px solid var(--border-hairline);}
+</style></head><body>
+  <div class="row">
+    <div class="cell b" style="background:var(--white);color:var(--ink)">
+      <div class="eye" style="color:var(--coral)">Default · white</div>
+      <div class="h">Customer operations,<br>quietly handled.</div>
+      <div class="pill">Book a demo</div>
+    </div>
+    <div class="cell" style="background:var(--ink);color:var(--off-white)">
+      <div class="eye" style="color:var(--coral)">Loud · ink</div>
+      <div class="h">Support that<br>feels human.</div>
+      <div class="pill">Book a demo</div>
+    </div>
+  </div>
+</body></html>
