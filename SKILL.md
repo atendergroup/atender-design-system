@@ -27,7 +27,7 @@ If the user invokes this skill without any other guidance, ask them what they wa
 
 1. **White is the surface, ink carries the words.** Default to white/off-white with ink text.
 2. **Ink is the loud alternative** — one ink moment per deliverable (cover, divider, closing, hero band).
-3. **Lime is the eye-catcher, never the wallpaper** — CTAs, the logo on ink, small highlights. Never a full background.
+3. **Lime is the eye-catcher, never the wallpaper** — CTAs, the `:D` emblem on ink, small highlights. Never a full background. (The wordmark goes *white* on ink, not lime — too low-contrast.)
 4. **Manrope everywhere** (Poppins/Inter fallback). Headings Bold/ExtraBold, tight tracking; body Regular, airy.
 5. **Generous whitespace, calm logo placement.** Left-aligned, one accent at a time.
 
