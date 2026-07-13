@@ -23,9 +23,12 @@
   --radius-xl: 20px;         /* hero visual slots, large media */
   --radius-pill: 999px;      /* buttons, tags, callouts */
 
-  /* Logo clearspace = 1/4 of logo height; min wordmark width 96px */
+  /* The wordmark is sized by HEIGHT, never width (it is ~7.5:1 — a width blows it
+     into a full-page banner). Clearspace = 1/4 of logo height on every side. */
   --logo-clearspace-ratio: 0.25; /* @kind other */
-  --logo-min-width: 96px;
+  --logo-height: 32px;           /* default on a page/slide; 40px on a cover */
+  --logo-height-cover: 40px;     /* never exceed 48px */
+  --logo-max-width: 300px;       /* safety belt only — should never engage */
 
   /* Shadows — quiet, never on the logo or headings */
   --shadow-card: 0 1px 2px rgba(23, 25, 33, 0.04), 0 4px 16px rgba(23, 25, 33, 0.06);

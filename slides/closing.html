@@ -5,7 +5,10 @@
   body{font-family:var(--font-sans);}
   .slide{width:1280px;height:720px;background:var(--ink);color:var(--off-white);
     padding:72px 88px;display:flex;flex-direction:column;}
-  .logo{height:38px;width:auto;}
+  /* .slide is a flex column, so the logo is a flex item: align-self:flex-start
+     stops align-items:stretch from widening it to a full-slide banner; max-width
+     is a belt. Size by height only — never a width. */
+  .logo{height:38px;width:auto;max-width:300px;align-self:flex-start;}
   .body{flex:1;display:flex;flex-direction:column;justify-content:center;}
   h1{font-size:80px;font-weight:800;line-height:1.04;letter-spacing:-0.03em;}
   .pill{align-self:flex-start;margin-top:36px;background:var(--lime);color:var(--ink);
