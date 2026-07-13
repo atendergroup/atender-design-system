@@ -1,0 +1,127 @@
+{
+  "brand": "Atender",
+  "colors": {
+    "primary": {
+      "lime": "#DEE57C",
+      "ink": "#171921"
+    },
+    "supporting": {
+      "coral": "#E9623D",
+      "pink": "#E997AF",
+      "peach": "#F2986C"
+    },
+    "extended": {
+      "navy-dark": "#1C2335",
+      "navy": "#2D4477",
+      "mint": "#A0C9CB",
+      "brick": "#733635",
+      "teal-dark": "#172B36",
+      "teal": "#114C5A",
+      "gold": "#FFC801",
+      "sage": "#D9E8E3"
+    },
+    "neutral": {
+      "white": "#FFFFFF",
+      "off-white": "#FAFAF7",
+      "ink": "#171921"
+    }
+  },
+  "palette_rules": {
+    "default_surface": "White (#FFFFFF, or off-white #FAFAF7) is the default background for content-heavy pages, slides, and documents. This mirrors the brand guide itself.",
+    "secondary_surface": "Ink (#171921) is the secondary surface, used for covers, section dividers, closing/loud moments, and the space immediately around the lime logo when shown on dark.",
+    "lime_is_accent": "Lime (#DEE57C) is NEVER a dominant surface color. Soaking a page or slide in lime washes out its purpose. Lime is reserved for: (1) CTA buttons / primary actions, (2) the wordmark/emblem when paired against an ink or dark-photo field, (3) small informational callouts, pull-quotes, or highlight pills — but only when there is no CTA competing for attention on the same surface.",
+    "supporting_accents": "Coral (#E9623D), pink (#E997AF), peach (#F2986C) appear sparingly — a single highlighted word, one chart series, one small marker. Never backgrounds. Never more than one accent at a time per page.",
+    "text_on_white": "#171921 (ink)",
+    "text_on_ink": "#FAFAF7 (off-white) for body. For emphasis use a single supporting accent (coral/peach/pink) — never lime, which is reserved for the wordmark and CTA on ink and must stay the only lime element.",
+    "never": "Do not use lime, coral, pink, peach, or any secondary color as the full-bleed background of a content page. Do not pair two accent colors at the same visual weight."
+  },
+  "typography": {
+    "family": "Manrope",
+    "fallback": "Inter, Poppins, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+    "bundled_offline_fallback": {
+      "family": "Poppins",
+      "rationale": "Geometric humanist sans-serif, visually near-identical rhythm to Manrope, shipped inside the skill so offline renderers (e.g. WeasyPrint in a sandboxed host) still produce on-brand type.",
+      "files": {
+        "light": "assets/fonts/Poppins-Light.ttf",
+        "regular": "assets/fonts/Poppins-Regular.ttf",
+        "medium": "assets/fonts/Poppins-Medium.ttf",
+        "bold": "assets/fonts/Poppins-Bold.ttf"
+      }
+    },
+    "weights": {
+      "light": 300,
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700,
+      "extrabold": 800
+    },
+    "scale_px": {
+      "h1": 64,
+      "h2": 48,
+      "subheader1": 32,
+      "subheader2": 24,
+      "p1": 18,
+      "p2": 16,
+      "caption": 13
+    },
+    "line_heights": {
+      "display": 1.1,
+      "heading": 1.2,
+      "body": 1.5
+    },
+    "tracking": {
+      "display": "-0.02em",
+      "body": "0"
+    }
+  },
+  "logo": {
+    "wordmark": {
+      "dark_svg": "assets/logos/wordmark-dark.svg",
+      "dark_png_1x": "assets/logos/wordmark-dark.png",
+      "dark_png_hires": "assets/logos/wordmark-dark-hires.png",
+      "lime_svg": "assets/logos/wordmark-lime.svg",
+      "lime_png_1x": "assets/logos/wordmark-lime.png",
+      "lime_png_hires": "assets/logos/wordmark-lime-hires.png",
+      "white_svg": "assets/logos/wordmark-white.svg",
+      "white_png_1x": "assets/logos/wordmark-white.png",
+      "white_png_hires": "assets/logos/wordmark-white-hires.png"
+    },
+    "emblem": {
+      "dark_png": "assets/logos/emblem-dark.png",
+      "dark_png_hires": "assets/logos/emblem-dark-2000.png",
+      "lime_png": "assets/logos/emblem-lime.png",
+      "white_png": "assets/logos/emblem-white.png"
+    },
+    "usage": {
+      "on_light": "Use wordmark-dark (ink) on white, lime, or other light surfaces.",
+      "on_dark": "Use wordmark-lime on ink/dark-navy. Use wordmark-white only when color is unavailable or on photography.",
+      "clearspace": "Maintain clearspace equal to 1/4 of the logo's total height on every side. Never crowd.",
+      "aspect_ratio": 7.49,
+      "sizing_axis": "height",
+      "height_px": { "min": 28, "default": 32, "cover": 40, "max": 48 },
+      "max_width_px": 300,
+      "max_fraction_of_content_width": 0.33,
+      "never": "Never set a width on the wordmark — size it by height only (width:auto). The wordmark is 7.49:1; any width-based sizing (width:100%, width:60%, percentage or absolute, or an HTML width= attribute) produces a full-page band. It is proportional and un-skewed, and still wrong: oversizing is a separate error from stretching. Also never recolor outside the palette, add drop shadows, place on busy photography without a tint overlay, or rotate.",
+      "hero_moment": "For a large brand moment on a cover, use the emblem at 64-96px — never an enlarged wordmark."
+    }
+  },
+  "spacing_px": {
+    "xs": 4,
+    "s": 8,
+    "m": 16,
+    "l": 24,
+    "xl": 40,
+    "xxl": 64
+  },
+  "radius_px": {
+    "s": 4,
+    "m": 8,
+    "l": 16,
+    "pill": 999
+  },
+  "voice": {
+    "tone": "Warm, precise, human. We're the friend who happens to run an operations team. Avoid corporate puffery; avoid emoji in formal deliverables.",
+    "smile_emblem_note": "The :D inside the D is the soul of the brand — use the emblem sparingly so it keeps landing."
+  }
+}

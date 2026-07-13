@@ -1,0 +1,15 @@
+{
+  "name": "atender",
+  "description": "Atender's design plugin — apply the Atender brand (colors, Manrope type, logo usage, layout) to PDFs, Word docs, decks, and HTML.",
+  "owner": { "name": "Erik Windahl Olsen", "url": "https://atender.com" },
+  "plugins": [
+    {
+      "name": "atender-design",
+      "source": "./plugin/plugins/atender-design",
+      "description": "Apply Atender's visual brand — colors, Manrope typography, logo usage, layout rhythm — to PDFs, Word docs, slide decks, HTML pages, and other deliverables.",
+      "version": "0.1.1",
+      "category": "design",
+      "tags": ["atender", "design", "branding", "templates"]
+    }
+  ]
+}
