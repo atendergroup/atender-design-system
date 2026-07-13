@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{ title }}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink:       #171921;
+    --off-white: #FAFAF7;
+    --white:     #FFFFFF;
+    --lime:      #DEE57C;
+    --muted-on-white: #6B6D75;
+    --muted-on-ink:   #A8A9AD;
+    --rule-on-white:  #E4E5E8;
+    --rule-on-ink:    #2E303A;
+
+    --bg:            {{ background }};
+    --text:          {{ text_color }};
+    --text-muted:    {{ text_muted }};
+    --accent:        {{ accent_color }};
+    --rule:          {{ rule_color }};
+
+    --font: 'Manrope', 'Poppins', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    font-family: var(--font);
+    color: var(--text);
+    background: var(--bg);
+    font-size: 18px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: inherit; text-decoration: none; }
+
+  .container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 56px;
+  }
+
+  /* -------- top nav -------- */
+  .nav {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    column-gap: 40px;
+    padding: 28px 0;
+  }
+  .nav .logo img { height: 32px; display: block; }
+  .nav ul {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+    justify-self: center;
+    font-size: 15px;
+    font-weight: 500;
+  }
+  .nav ul a { color: var(--text); opacity: 0.75; }
+  .nav ul a:hover { opacity: 1; }
+  .nav .sign-in {
+    font-size: 15px;
+    font-weight: 600;
+  }
+
+  /* -------- hero -------- */
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 64px;
+    align-items: center;
+    padding: 80px 0 96px;
+  }
+  .hero .eyebrow {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 20px;
+  }
+  .hero h1 {
+    font-size: clamp(48px, 5.5vw, 80px);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.025em;
+    margin: 0 0 24px 0;
+    color: var(--text);
+  }
+  .hero .subtitle {
+    font-size: 20px;
+    line-height: 1.5;
+    color: var(--text);
+    max-width: 36rem;
+    margin: 0 0 32px 0;
+  }
+  .hero .cta-row {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    background: var(--lime);
+    color: var(--ink);
+    padding: 14px 28px;
+    border-radius: 999px;
+    font-size: 15px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: transform 120ms ease;
+  }
+  .btn-primary:hover { transform: translateY(-1px); }
+  .btn-secondary {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text);
+    opacity: 0.8;
+  }
+  .btn-secondary:hover { opacity: 1; }
+
+  /* hero visual slot — right column of the hero grid */
+  .hero-visual {
+    /* An intentionally quiet visual slot. Do NOT use absolute positioning
+       inside this column — if a hero "screenshot" or product card is shown,
+       place it with normal flow so it cannot overlap the headline. */
+    border-radius: 20px;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+    background: {{ hero_visual_bg }};
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  /* -------- value props strip -------- */
+  .value-props {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 32px;
+    padding: 64px 0;
+    border-top: 1px solid var(--rule);
+  }
+  .vp .num {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    margin-bottom: 12px;
+  }
+  .vp h3 {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    color: var(--text);
+    margin-bottom: 12px;
+  }
+  .vp p {
+    font-size: 15px;
+    line-height: 1.55;
+    color: var(--text);
+    opacity: 0.82;
+  }
+
+  /* -------- footer -------- */
+  .footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 32px 0 48px;
+    border-top: 1px solid var(--rule);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+
+  /* -------- responsive: one-column below 900px -------- */
+  @media (max-width: 900px) {
+    .container { padding: 0 24px; }
+    .nav { grid-template-columns: auto 1fr; }
+    .nav ul { display: none; }
+    .hero {
+      grid-template-columns: 1fr;
+      row-gap: 48px;
+      padding: 48px 0 64px;
+    }
+    .value-props {
+      grid-template-columns: 1fr;
+      row-gap: 32px;
+      padding: 48px 0;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <nav class="nav">
+    <div class="logo"><img src="{{ logo_data_uri }}" alt="Atender"></div>
+    <ul>{{ nav_items_html }}</ul>
+    <a class="sign-in" href="{{ signin_url }}">{{ signin_label }}</a>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      {{ eyebrow_html }}
+      <h1>{{ headline_html }}</h1>
+      <p class="subtitle">{{ subtitle }}</p>
+      <div class="cta-row">
+        <a class="btn-primary" href="{{ cta_primary_url }}">{{ cta_primary_label }}</a>
+        {{ cta_secondary_html }}
+      </div>
+    </div>
+    <div class="hero-visual">{{ hero_visual_label }}</div>
+  </section>
+
+  {{ value_props_html }}
+
+  <footer class="footer">
+    <span>{{ footer_left }}</span>
+    <span>{{ footer_right }}</span>
+  </footer>
+
+</div>
+</body>
+</html>

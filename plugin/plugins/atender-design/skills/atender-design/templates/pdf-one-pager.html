@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>{{ title }}</title>
+<style>
+  @page {
+    size: Letter;
+    margin: 0;
+  }
+
+  @font-face {
+    font-family: 'Atender Sans';
+    src: url('{{ font_regular }}');
+    font-weight: 400;
+  }
+  @font-face {
+    font-family: 'Atender Sans';
+    src: url('{{ font_medium }}');
+    font-weight: 500;
+  }
+  @font-face {
+    font-family: 'Atender Sans';
+    src: url('{{ font_bold }}');
+    font-weight: 700;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    font-family: 'Atender Sans', 'Manrope', Inter, -apple-system, sans-serif;
+    color: {{ text_color }};
+    background: {{ background }};
+    font-size: 14px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    width: 8.5in;
+    height: 11in;
+    padding: 56px 64px 56px 64px;
+    display: grid;
+    grid-template-rows: auto auto 1fr auto auto;
+    row-gap: 32px;
+    background: {{ background }};
+  }
+
+  /* 1. Header row — logo left, eyebrow right */
+  .header {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    column-gap: 24px;
+  }
+  .header img.logo {
+    height: 40px;
+    width: auto;
+  }
+  .header .eyebrow {
+    justify-self: end;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: {{ text_color }};
+    opacity: 0.7;
+  }
+
+  /* 2. Title block */
+  .title-block {
+    margin-top: 8px;
+  }
+  .title-block h1 {
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    color: {{ text_color }};
+    max-width: 10in;
+  }
+  .title-block .subtitle {
+    margin-top: 20px;
+    font-size: 16px;
+    line-height: 1.5;
+    color: {{ text_color }};
+    max-width: 6.5in;
+  }
+  .title-block .subtitle .accent {
+    color: {{ accent_color }};
+    font-weight: 600;
+  }
+
+  /* 3. Value props row — three equal columns, no overlap possible */
+  .value-props {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 24px;
+    align-content: start;
+  }
+  /* Value props use a supporting-color top rule + matching number —
+     the rule + number are the "accent seasoning" per the brand guide's
+     one-accent-at-a-time rule. No card fills; rhythm stays quiet. */
+  .vp {
+    padding: 18px 0 0 0;
+    border-top: 2px solid {{ accent_color }};
+    min-height: 150px;
+  }
+  .vp .num {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: {{ accent_color }};
+  }
+  .vp h3 {
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    color: {{ text_color }};
+  }
+  .vp p {
+    margin-top: 10px;
+    font-size: 13px;
+    line-height: 1.55;
+    color: {{ text_color }};
+    opacity: 0.82;
+  }
+
+  /* 4. CTA row */
+  .cta {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    column-gap: 24px;
+    padding-top: 24px;
+    border-top: 1px solid {{ rule_color }};
+  }
+  .cta .cta-text {
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: {{ text_color }};
+  }
+  .cta .cta-text .lead {
+    font-weight: 700;
+    display: block;
+    margin-bottom: 2px;
+  }
+  .cta .pill {
+    display: inline-block;
+    padding: 12px 22px;
+    background: {{ pill_bg }};
+    color: {{ pill_fg }};
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+  }
+
+  /* 5. Footer caption */
+  .footer {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: {{ text_color }};
+    opacity: 0.55;
+    display: flex;
+    justify-content: space-between;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="header">
+    <img class="logo" src="{{ logo_data_uri }}" alt="Atender">
+    <div class="eyebrow">{{ eyebrow }}</div>
+  </div>
+
+  <div class="title-block">
+    <h1>{{ title }}</h1>
+    {{ subtitle_html }}
+  </div>
+
+  <div class="value-props">
+    <div class="vp">
+      <div class="num">01</div>
+      <h3>{{ vp1_title }}</h3>
+      <p>{{ vp1_body }}</p>
+    </div>
+    <div class="vp">
+      <div class="num">02</div>
+      <h3>{{ vp2_title }}</h3>
+      <p>{{ vp2_body }}</p>
+    </div>
+    <div class="vp">
+      <div class="num">03</div>
+      <h3>{{ vp3_title }}</h3>
+      <p>{{ vp3_body }}</p>
+    </div>
+  </div>
+
+  {{ cta_block_html }}
+
+  <div class="footer">
+    <span>{{ footer_left }}</span>
+    <span>{{ footer_right }}</span>
+  </div>
+</div>
+</body>
+</html>

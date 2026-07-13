@@ -1,0 +1,15 @@
+{
+  "name": "atender-design",
+  "version": "0.1.1",
+  "description": "Apply Atender's visual brand \u2014 colors, typography, logo usage, layout rhythm \u2014 to PDFs, Word docs, slide decks, HTML pages, and other deliverables.",
+  "author": {
+    "name": "Erik Windahl Olsen",
+    "email": "ewo@luckyriver.com"
+  },
+  "keywords": [
+    "atender",
+    "design",
+    "branding",
+    "templates"
+  ]
+}
